@@ -40,8 +40,8 @@ done
 (( TOTAL_SWIPES > 32000 )) || exit 2
 (( CLIENT_THREADS <= TOTAL_SWIPES - 32000 )) || exit 2
 
-if (( BATCH_ACK_SIZE != 1 )); then
-  echo "Batch ACK is not implemented yet." >&2
+if (( BATCH_ACK_SIZE > PREFETCH_COUNT )); then
+  echo "Batch ACK size cannot exceed prefetch count." >&2
   exit 2
 fi
 [[ "$EXPECTED" =~ ^[1-9][0-9]*$ ]] || { echo 'EXPECTED must be a positive integer' >&2; exit 2; }
@@ -262,6 +262,7 @@ echo "$startup_line"
 
 if [[ "$startup_line" != *"maxThreads=$CONSUMER_THREADS,"* ||
       "$startup_line" != *"prefetch=$PREFETCH_COUNT,"* ||
+      "$startup_line" != *"batchAckSize=$BATCH_ACK_SIZE" ||
       "$startup_line" != *"dynamicScaling=$DYNAMIC_SCALING,"* ]]; then
   echo "ERROR: Consumer tuning parameters do not match." >&2
   exit 1
@@ -389,6 +390,13 @@ consumer_received="$(extract_num "$final_line" received)"
 consumer_consumed="$(extract_num "$final_line" consumed)"
 consumer_processed="$(extract_num "$final_line" processed)"
 aggregation_failures="$(extract_num "$final_line" aggregationFailures)"
+batch_ack_line=$(grep 'BATCH_ACK_METRICS' "$SUMMARY_FILE" | tail -1)
+
+ack_calls="$(extract_num "$batch_ack_line" ackCalls)"
+fallback_channels="$(extract_num "$batch_ack_line" fallbackChannels)"
+
+[[ "$ack_calls" =~ ^[0-9]+$ &&
+   "$fallback_channels" =~ ^[0-9]+$ ]] || exit 1
 [[ "$consumer_received" =~ ^[0-9]+$ && "$consumer_consumed" =~ ^[0-9]+$ && "$consumer_processed" =~ ^[0-9]+$ ]] || {
   echo "ERROR: unable to parse final stats: $final_line" >&2; exit 1;
 }
@@ -401,9 +409,18 @@ read -r final_ready final_unacked final_dead <<< "$queue_status"
 # concurrent external producers, or uncertain publisher confirms.
 verdict='PASS_BASELINE'
 reasons='All isolated no-retry baseline checks passed; producer confirms were not independently collected.'
+
 if (( http_failed != 0 || http_success != EXPECTED || http_attempts != EXPECTED || consumer_received != EXPECTED || consumer_processed != EXPECTED || consumer_consumed != EXPECTED || final_ready != 0 || final_unacked != 0 || final_dead != 0 )) || [[ "$aggregation_failures" != '0' ]]; then
   verdict='INCONCLUSIVE_OR_FAIL'
   reasons='Count mismatch, retry/uncertainty, DLQ, or aggregation errors; inspect logs. No-loss not proven.'
+fi
+
+if (( fallback_channels != 0 ||
+      ack_calls < 1 ||
+      ack_calls > consumer_consumed ||
+      (BATCH_ACK_SIZE == 1 && ack_calls != consumer_consumed) )); then
+    verdict='INCONCLUSIVE_OR_FAIL'
+    reasons="$reasons Invalid ACK metrics or fallback."
 fi
 
 # Queue depth peak and average based on samples; see CSV for profile.
@@ -419,7 +436,9 @@ read -r peak_ready avg_ready peak_pending avg_pending <<< "$(awk -F, 'NR>1 {n++;
   echo "Client HTTP failed: $http_failed"
   echo "Client HTTP attempts: $http_attempts"
   echo "Consumer received deliveries: $consumer_received"
-  echo "Consumer ACK calls: $consumer_consumed"
+  echo "Consumer acknowledged deliveries: $consumer_consumed"
+  echo "Consumer ACK calls: $ack_calls"
+  echo "Consumer fallback channels: $fallback_channels"
   echo "Consumer unique processed events (JVM): $consumer_processed"
   echo "Aggregation failures: $aggregation_failures"
   echo "RabbitMQ final ready: $final_ready"

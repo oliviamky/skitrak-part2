@@ -1,0 +1,17 @@
+INFO: TIMING_SUMMARY_STARTED
+Dec 04, 2026 5:32:04 PM ConsumerPool printTimingStats
+INFO: CONSUMER_LAG_SUMMARY samples=500000 mean=8.423 ms, max=429 ms, >=100ms=3503 (0.70%), invalid=0
+Dec 04, 2026 5:32:05 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_JSON_DESERIALIZATION samples=500000 mean=0.0112 ms p95=0.0110 ms p99=0.0203 ms
+Dec 04, 2026 5:32:05 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_SKIER_VERTICAL samples=500000 mean=0.0021 ms p95=0.0016 ms p99=0.0033 ms
+Dec 04, 2026 5:32:06 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_TOPN samples=500000 mean=0.0006 ms p95=0.0010 ms p99=0.0026 ms
+Dec 04, 2026 5:32:06 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_RESORT_LOCK_WAIT samples=500000 mean=0.0001 ms p95=0.0001 ms p99=0.0002 ms
+Dec 04, 2026 5:32:06 PM ConsumerPool printTimingStats
+INFO: BATCH_ACK_METRICS ackCalls=35741 fallbackChannels=0
+Dec 04, 2026 5:32:06 PM ConsumerPool printTimingStats
+INFO: CONSUMER_INCOMPLETE_STATS received=500000 consumed=500000 processed=500000 aggregationFailures=0
+Dec 04, 2026 5:32:06 PM ConsumerPool printTimingStats
+INFO: TIMING_SUMMARY_COMPLETED

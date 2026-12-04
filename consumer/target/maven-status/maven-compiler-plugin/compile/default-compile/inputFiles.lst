@@ -8,13 +8,11 @@
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/ConsumerPool.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/model/SkierNode.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/AutoScale.java
-/Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/model/ResponseMsg.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/AsyncLeaderboardBroadcast.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/Aggregator.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/LeaderboardSubscriber.java
-/Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/util/ConsumerConfig.java
+/Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/BatchAckState.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/model/SwipeGen.java
-/Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/util/RequestStats.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/DeadLetterQueue.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/util/ConsumerLag.java
 /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/src/main/java/IngestPath.java

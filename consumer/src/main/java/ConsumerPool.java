@@ -45,7 +45,12 @@ public class ConsumerPool implements AutoCloseable {
     private final AtomicLong recoveryCompleted = new AtomicLong();
     private final LongAdder workerBusyNanos = new LongAdder();
     private final int prefetchCount = Integer.parseInt(System.getenv().getOrDefault("PREFETCH_COUNT", "50"));
+    private final int batchAckSize = Integer.parseInt(System.getenv().getOrDefault("BATCH_ACK_SIZE", "1"));
+    private final AtomicLong ackCalls = new AtomicLong(0);
+    private final List<BatchAckState> ackStates = new ArrayList<>();
+    private final ScheduledExecutorService ackScheduler = Executors.newSingleThreadScheduledExecutor();
 
+    private static final long ACK_FLUSH_MS = 50;
     private static final long SHUTDOWN_TIMEOUT_MS = 30_000;
 
     private final List<String> consumerTags = new ArrayList<>();
@@ -63,6 +68,9 @@ public class ConsumerPool implements AutoCloseable {
         }
         if (prefetchCount < 1 || prefetchCount > 65535) {
             throw new IllegalArgumentException("Invalid prefetch count");
+        }
+        if (batchAckSize < 1 || batchAckSize > prefetchCount) {
+            throw new IllegalArgumentException("Invalid batch ACK size");
         }
         aggregator = new Aggregator();
         this.maxThreads = maxThreads;
@@ -141,6 +149,14 @@ public class ConsumerPool implements AutoCloseable {
                     String queueName = "resort." + resortId;
                     channel.queueDeclarePassive(queueName);
                     int finalResortId = resortId;
+                    BatchAckState ackState = new BatchAckState(channel);
+                    ackStates.add(ackState);
+
+                    channel.addShutdownListener(signal -> {
+                        if (!signal.isInitiatedByApplication()) {
+                            ackState.disableBatching();
+                        }
+                    });
                     DeliverCallback callback = (consumerTag, delivery) -> {
                         receivedTotal.incrementAndGet();
                         long receivedAtMs = System.currentTimeMillis();
@@ -162,22 +178,25 @@ public class ConsumerPool implements AutoCloseable {
                         } catch (JsonParseException | IllegalArgumentException | IllegalStateException e) {
                             logger.log(Level.WARNING, "Invalid message; rejecting: " + queueName, e);
                             try {
-                                channel.basicNack(deliveryTag, false, false);
-                            } catch (IOException nackError) {
+//                                channel.basicNack(deliveryTag, false, false);
+                                ackState.nack(deliveryTag, consumedTotal, ackCalls);
+                            } catch (IOException | RuntimeException nackError) {
                                 logger.log(Level.SEVERE, "NACK failed", nackError);
                             }
                             return;
                         }
                         boolean processed = retryThreeTimes(swipe, queueName);
+
                         try {
                             if (processed) {
-                                channel.basicAck(deliveryTag, false);
-                                consumedTotal.incrementAndGet();
+                                ackState.ack(deliveryTag, ackCalls,
+                                        consumedTotal, batchAckSize);
                             } else {
-                                channel.basicNack(deliveryTag, false, false);
+                                ackState.nack(deliveryTag, consumedTotal, ackCalls);
                             }
-                        } catch (IOException e) {
-                            logger.log(Level.SEVERE, "ACK/NACK failed; delivery state uncertain", e);
+                        } catch (IOException | RuntimeException e) {
+                            logger.log(Level.SEVERE,
+                                    "ACK/NACK failed; delivery state uncertain", e);
                         }
                     };
                     CountDownLatch cancelDone = new CountDownLatch(1);
@@ -201,6 +220,17 @@ public class ConsumerPool implements AutoCloseable {
                     consumerTags.add(consumerTag);
                     cancelCompleted.add(cancelDone);
                 }
+                if (batchAckSize > 1) {
+                    ackScheduler.scheduleWithFixedDelay(() -> {
+                        for (BatchAckState state : ackStates) {
+                            try {
+                                state.flush(ackCalls,consumedTotal);
+                            } catch (IOException | RuntimeException e) {
+                                logger.log(Level.WARNING, "ACK flush failed", e);
+                            }
+                        }
+                    }, ACK_FLUSH_MS, ACK_FLUSH_MS, TimeUnit.MILLISECONDS);
+                }
                 monitorChannel = connection.createChannel();
                 started.set(true);
                 autoScale = new AutoScale(this, monitorChannel);
@@ -211,7 +241,8 @@ public class ConsumerPool implements AutoCloseable {
                         ", maxThreads=" + maxThreads +
                         ", prefetch=" + prefetchCount +
                         ", dynamicScaling=" + DYNAMIC_SCALING +
-                        ", poolSize=" + getPoolSize());
+                        ", poolSize=" + getPoolSize() +
+                        ", batchAckSize=" + batchAckSize);
             }
         } catch (IOException | TimeoutException | RuntimeException e){
             if(initStarted){
@@ -321,6 +352,9 @@ public class ConsumerPool implements AutoCloseable {
         logger.info(aggregator.verticalTimingSummary());
         logger.info(aggregator.topNTimingSummary());
         logger.info(aggregator.resortLockTimingSummary());
+        logger.info("BATCH_ACK_METRICS ackCalls=" + ackCalls.get()
+                + " fallbackChannels=" + ackStates.stream()
+                .filter(BatchAckState::isIndividualOnly).count());
         String status = complete ? "FINAL" : "INCOMPLETE";
         logger.info(String.format("CONSUMER_%s_STATS received=%d consumed=%d " + "processed=%d aggregationFailures=%d",
                 status, receivedTotal.get(), consumedTotal.get(), aggregator.getProcessedCount(),
@@ -375,6 +409,30 @@ public class ConsumerPool implements AutoCloseable {
         } else {
             logger.warning("Graceful drain incomplete; " + "unacked messages may be redelivered");
         }
+        ackScheduler.shutdown();
+
+        try {
+            if (!ackScheduler.awaitTermination(5, TimeUnit.SECONDS)) {
+                ackScheduler.shutdownNow();
+                drained = false;
+            }
+        } catch (InterruptedException e) {
+            ackScheduler.shutdownNow();
+            Thread.currentThread().interrupt();
+            drained = false;
+        }
+
+        if (drained) {
+            for (BatchAckState state : ackStates) {
+                try {
+                    state.flush(ackCalls,consumedTotal);
+                } catch (IOException | RuntimeException e) {
+                    drained = false;
+                    logger.log(Level.WARNING, "Final ACK failed", e);
+                }
+            }
+        }
+
         for (Channel channel : channels) {
             try {
                 if (channel.isOpen()) {
