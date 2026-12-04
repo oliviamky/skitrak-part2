@@ -1,0 +1,27 @@
+SkiTrak Assignment 2 Benchmark Report
+Run ID: 20261203_172020
+Consumer Invocation ID: 3ca5a4aa9e0a438a96c682b3728a20dd
+Result: PASS_BASELINE
+Note: All isolated no-retry baseline checks passed; producer confirms were not independently collected.
+Expected logical swipes (warmup + main): 1000000
+Client HTTP 201: 1000000
+Client HTTP failed: 0
+Client HTTP attempts: 1000000
+Consumer received deliveries: 1000000
+Consumer ACK calls: 1000000
+Consumer unique processed events (JVM): 1000000
+Aggregation failures: 0
+RabbitMQ final ready: 0
+RabbitMQ final unacked: 0
+RabbitMQ final DLQ: 0
+Sampled peak ready depth: 36
+Sampled mean ready depth: 3.57
+Sampled peak (ready + unacked): 148
+Sampled mean (ready + unacked): 48.51
+Producer confirmed count: NOT AVAILABLE (no cross-EC2 snapshot in current code)
+Other producer idle check: NOT AVAILABLE (requires isolated benchmark environment or ingestion gate)
+Consumer lag: INFO: CONSUMER_LAG_SUMMARY samples=1000000 mean=13.593 ms, max=305 ms, >=100ms=3117 (0.31%), invalid=0
+Queue depth CSV: /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/benchmark-results/20261203_172020/queue-depth.csv
+Client log: /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/benchmark-results/20261203_172020/client.log
+Consumer journal: /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/benchmark-results/20261203_172020/consumer-journal.log
+Consumer summary: /Users/oliviamiuki/IdeaProjects/AssignmentOne/consumer/benchmark-results/20261203_172020/consumer-summary.log

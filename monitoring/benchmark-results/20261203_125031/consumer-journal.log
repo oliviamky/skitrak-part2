@@ -1,0 +1,229 @@
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Dec 03, 2026 8:50:49 PM ConsumerPool start
+INFO: ConsumerPool started: channels=10, registrations=10, initialThreads=10, maxThreads=10, prefetch=20, dynamicScaling=false, poolSize=10
+Dec 03, 2026 8:50:54 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=0 peakPerChannel=0 capacity=160 acked=0 failed=0 timeouts=0 backpressure=0 avgConfirmMs=0.000 maxConfirmMs=0
+Dec 03, 2026 8:50:54 PM AutoScale checkAndScale
+INFO: CPU=0.00%, QueueReady=0, HeapUsed=9.17 MB, HeapMax=478.00 MB, ReceivedTotal=0, ConsumedTotal=0, ConsumeRate=0.00 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.00, WorkerUtilization=0.00%, QueuedTasks=0, CompletedTasks=10, LargestPoolSize=10
+Dec 03, 2026 8:50:59 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=706 failed=0 timeouts=0 backpressure=0 avgConfirmMs=2.873 maxConfirmMs=15
+Dec 03, 2026 8:50:59 PM AutoScale checkAndScale
+INFO: CPU=21.59%, QueueReady=0, HeapUsed=12.68 MB, HeapMax=478.00 MB, ReceivedTotal=2682, ConsumedTotal=2682, ConsumeRate=535.01 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.73, WorkerUtilization=7.34%, QueuedTasks=0, CompletedTasks=2355, LargestPoolSize=10
+Dec 03, 2026 8:51:04 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=886 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.030 maxConfirmMs=15
+Dec 03, 2026 8:51:04 PM AutoScale checkAndScale
+INFO: CPU=20.12%, QueueReady=0, HeapUsed=15.86 MB, HeapMax=478.00 MB, ReceivedTotal=6846, ConsumedTotal=6846, ConsumeRate=830.47 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.20, WorkerUtilization=1.96%, QueuedTasks=0, CompletedTasks=5763, LargestPoolSize=10
+Dec 03, 2026 8:51:09 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1029 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.231 maxConfirmMs=18
+Dec 03, 2026 8:51:09 PM AutoScale checkAndScale
+INFO: CPU=19.28%, QueueReady=0, HeapUsed=10.70 MB, HeapMax=478.00 MB, ReceivedTotal=11853, ConsumedTotal=11853, ConsumeRate=999.60 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.17, WorkerUtilization=1.65%, QueuedTasks=0, CompletedTasks=9738, LargestPoolSize=10
+Dec 03, 2026 8:51:14 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1112 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.317 maxConfirmMs=18
+Dec 03, 2026 8:51:14 PM AutoScale checkAndScale
+INFO: CPU=5.85%, QueueReady=0, HeapUsed=19.56 MB, HeapMax=478.00 MB, ReceivedTotal=16978, ConsumedTotal=16978, ConsumeRate=1023.36 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.11, WorkerUtilization=1.11%, QueuedTasks=0, CompletedTasks=13745, LargestPoolSize=10
+Dec 03, 2026 8:51:19 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1201 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.347 maxConfirmMs=18
+Dec 03, 2026 8:51:19 PM AutoScale checkAndScale
+INFO: CPU=7.20%, QueueReady=0, HeapUsed=12.90 MB, HeapMax=478.00 MB, ReceivedTotal=22571, ConsumedTotal=22571, ConsumeRate=1113.48 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.11, WorkerUtilization=1.07%, QueuedTasks=0, CompletedTasks=18219, LargestPoolSize=10
+Dec 03, 2026 8:51:24 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1281 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.399 maxConfirmMs=18
+Dec 03, 2026 8:51:24 PM AutoScale checkAndScale
+INFO: CPU=7.50%, QueueReady=0, HeapUsed=16.18 MB, HeapMax=478.00 MB, ReceivedTotal=27989, ConsumedTotal=27989, ConsumeRate=1080.79 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.11, WorkerUtilization=1.12%, QueuedTasks=0, CompletedTasks=22515, LargestPoolSize=10
+Dec 03, 2026 8:51:29 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1335 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.463 maxConfirmMs=18
+Dec 03, 2026 8:51:29 PM AutoScale checkAndScale
+INFO: CPU=6.18%, QueueReady=0, HeapUsed=22.64 MB, HeapMax=478.00 MB, ReceivedTotal=32647, ConsumedTotal=32647, ConsumeRate=929.93 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.09, WorkerUtilization=0.94%, QueuedTasks=0, CompletedTasks=26125, LargestPoolSize=10
+Dec 03, 2026 8:51:34 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1437 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.587 maxConfirmMs=18
+Dec 03, 2026 8:51:34 PM AutoScale checkAndScale
+INFO: CPU=19.82%, QueueReady=0, HeapUsed=30.57 MB, HeapMax=478.00 MB, ReceivedTotal=43337, ConsumedTotal=43337, ConsumeRate=2122.30 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.19, WorkerUtilization=1.87%, QueuedTasks=0, CompletedTasks=33548, LargestPoolSize=10
+Dec 03, 2026 8:51:39 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1532 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.646 maxConfirmMs=18
+Dec 03, 2026 8:51:39 PM AutoScale checkAndScale
+INFO: CPU=13.55%, QueueReady=0, HeapUsed=41.72 MB, HeapMax=478.00 MB, ReceivedTotal=56034, ConsumedTotal=56034, ConsumeRate=2535.34 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.18, WorkerUtilization=1.81%, QueuedTasks=0, CompletedTasks=42206, LargestPoolSize=10
+Dec 03, 2026 8:51:44 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1596 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.737 maxConfirmMs=18
+Dec 03, 2026 8:51:44 PM AutoScale checkAndScale
+INFO: CPU=12.39%, QueueReady=0, HeapUsed=46.72 MB, HeapMax=478.00 MB, ReceivedTotal=66996, ConsumedTotal=66996, ConsumeRate=2183.23 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.48%, QueuedTasks=0, CompletedTasks=49610, LargestPoolSize=10
+Dec 03, 2026 8:51:49 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1654 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.781 maxConfirmMs=22
+Dec 03, 2026 8:51:49 PM AutoScale checkAndScale
+INFO: CPU=12.48%, QueueReady=0, HeapUsed=41.73 MB, HeapMax=478.00 MB, ReceivedTotal=77769, ConsumedTotal=77769, ConsumeRate=2141.32 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.12, WorkerUtilization=1.17%, QueuedTasks=1, CompletedTasks=56825, LargestPoolSize=10
+Dec 03, 2026 8:51:54 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1721 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.815 maxConfirmMs=22
+Dec 03, 2026 8:51:54 PM AutoScale checkAndScale
+INFO: CPU=15.72%, QueueReady=0, HeapUsed=48.46 MB, HeapMax=478.00 MB, ReceivedTotal=90266, ConsumedTotal=90266, ConsumeRate=2493.91 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.47%, QueuedTasks=0, CompletedTasks=65506, LargestPoolSize=10
+Dec 03, 2026 8:51:59 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1782 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.895 maxConfirmMs=22
+Dec 03, 2026 8:51:59 PM AutoScale checkAndScale
+INFO: CPU=19.11%, QueueReady=0, HeapUsed=56.19 MB, HeapMax=478.00 MB, ReceivedTotal=101270, ConsumedTotal=101270, ConsumeRate=2197.72 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.18, WorkerUtilization=1.81%, QueuedTasks=0, CompletedTasks=72817, LargestPoolSize=10
+Dec 03, 2026 8:52:04 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1839 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.937 maxConfirmMs=22
+Dec 03, 2026 8:52:04 PM AutoScale checkAndScale
+INFO: CPU=17.80%, QueueReady=0, HeapUsed=54.98 MB, HeapMax=478.00 MB, ReceivedTotal=112261, ConsumedTotal=112261, ConsumeRate=2186.39 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.17, WorkerUtilization=1.66%, QueuedTasks=0, CompletedTasks=80233, LargestPoolSize=10
+Dec 03, 2026 8:52:09 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1889 failed=0 timeouts=0 backpressure=0 avgConfirmMs=3.962 maxConfirmMs=22
+Dec 03, 2026 8:52:09 PM AutoScale checkAndScale
+INFO: CPU=16.05%, QueueReady=0, HeapUsed=67.26 MB, HeapMax=478.00 MB, ReceivedTotal=125168, ConsumedTotal=125168, ConsumeRate=2574.71 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.26%, QueuedTasks=0, CompletedTasks=89159, LargestPoolSize=10
+Dec 03, 2026 8:52:14 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1938 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.019 maxConfirmMs=22
+Dec 03, 2026 8:52:14 PM AutoScale checkAndScale
+INFO: CPU=15.83%, QueueReady=0, HeapUsed=67.60 MB, HeapMax=478.00 MB, ReceivedTotal=136262, ConsumedTotal=136262, ConsumeRate=2207.32 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.14, WorkerUtilization=1.37%, QueuedTasks=0, CompletedTasks=96577, LargestPoolSize=10
+Dec 03, 2026 8:52:19 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=1975 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.051 maxConfirmMs=22
+Dec 03, 2026 8:52:19 PM AutoScale checkAndScale
+INFO: CPU=17.90%, QueueReady=0, HeapUsed=78.81 MB, HeapMax=478.00 MB, ReceivedTotal=148062, ConsumedTotal=148062, ConsumeRate=2342.66 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.26%, QueuedTasks=0, CompletedTasks=104561, LargestPoolSize=10
+Dec 03, 2026 8:52:24 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2022 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.074 maxConfirmMs=22
+Dec 03, 2026 8:52:24 PM AutoScale checkAndScale
+INFO: CPU=24.12%, QueueReady=0, HeapUsed=75.98 MB, HeapMax=478.00 MB, ReceivedTotal=160362, ConsumedTotal=160362, ConsumeRate=2452.15 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.14, WorkerUtilization=1.43%, QueuedTasks=0, CompletedTasks=113024, LargestPoolSize=10
+Dec 03, 2026 8:52:29 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2068 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.128 maxConfirmMs=22
+Dec 03, 2026 8:52:29 PM AutoScale checkAndScale
+INFO: CPU=31.83%, QueueReady=0, HeapUsed=83.34 MB, HeapMax=478.00 MB, ReceivedTotal=171655, ConsumedTotal=171655, ConsumeRate=2247.81 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.54%, QueuedTasks=0, CompletedTasks=120570, LargestPoolSize=10
+Dec 03, 2026 8:52:34 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2105 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.141 maxConfirmMs=22
+Dec 03, 2026 8:52:34 PM AutoScale checkAndScale
+INFO: CPU=21.01%, QueueReady=0, HeapUsed=86.75 MB, HeapMax=478.00 MB, ReceivedTotal=183692, ConsumedTotal=183692, ConsumeRate=2393.99 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.12, WorkerUtilization=1.24%, QueuedTasks=0, CompletedTasks=128744, LargestPoolSize=10
+Dec 03, 2026 8:52:39 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2140 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.156 maxConfirmMs=22
+Dec 03, 2026 8:52:39 PM AutoScale checkAndScale
+INFO: CPU=13.85%, QueueReady=0, HeapUsed=101.30 MB, HeapMax=478.00 MB, ReceivedTotal=195664, ConsumedTotal=195664, ConsumeRate=2387.24 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.11, WorkerUtilization=1.09%, QueuedTasks=0, CompletedTasks=136945, LargestPoolSize=10
+Dec 03, 2026 8:52:44 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2171 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.180 maxConfirmMs=22
+Dec 03, 2026 8:52:44 PM AutoScale checkAndScale
+INFO: CPU=20.20%, QueueReady=0, HeapUsed=97.44 MB, HeapMax=478.00 MB, ReceivedTotal=206723, ConsumedTotal=206723, ConsumeRate=2204.31 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.26%, QueuedTasks=0, CompletedTasks=144303, LargestPoolSize=10
+Dec 03, 2026 8:52:49 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2209 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.192 maxConfirmMs=22
+Dec 03, 2026 8:52:49 PM AutoScale checkAndScale
+INFO: CPU=22.85%, QueueReady=0, HeapUsed=102.55 MB, HeapMax=478.00 MB, ReceivedTotal=218775, ConsumedTotal=218775, ConsumeRate=2382.29 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.33%, QueuedTasks=0, CompletedTasks=152578, LargestPoolSize=10
+Dec 03, 2026 8:52:54 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2243 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.228 maxConfirmMs=22
+Dec 03, 2026 8:52:54 PM AutoScale checkAndScale
+INFO: CPU=31.86%, QueueReady=0, HeapUsed=105.13 MB, HeapMax=478.00 MB, ReceivedTotal=230671, ConsumedTotal=230671, ConsumeRate=2370.67 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.32%, QueuedTasks=0, CompletedTasks=160781, LargestPoolSize=10
+Dec 03, 2026 8:52:59 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2273 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.249 maxConfirmMs=22
+Dec 03, 2026 8:52:59 PM AutoScale checkAndScale
+INFO: CPU=33.07%, QueueReady=0, HeapUsed=107.99 MB, HeapMax=478.00 MB, ReceivedTotal=241436, ConsumedTotal=241436, ConsumeRate=2149.13 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.12, WorkerUtilization=1.15%, QueuedTasks=0, CompletedTasks=168055, LargestPoolSize=10
+Dec 03, 2026 8:53:04 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2287 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.255 maxConfirmMs=22
+Dec 03, 2026 8:53:04 PM AutoScale checkAndScale
+INFO: CPU=26.34%, QueueReady=0, HeapUsed=111.27 MB, HeapMax=478.00 MB, ReceivedTotal=250282, ConsumedTotal=250282, ConsumeRate=1757.95 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.11, WorkerUtilization=1.05%, QueuedTasks=0, CompletedTasks=174179, LargestPoolSize=10
+Dec 03, 2026 8:53:09 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2313 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.283 maxConfirmMs=22
+Dec 03, 2026 8:53:09 PM AutoScale checkAndScale
+INFO: CPU=35.86%, QueueReady=0, HeapUsed=116.30 MB, HeapMax=478.00 MB, ReceivedTotal=262278, ConsumedTotal=262278, ConsumeRate=2390.59 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.25%, QueuedTasks=0, CompletedTasks=182380, LargestPoolSize=10
+Dec 03, 2026 8:53:14 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2335 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.299 maxConfirmMs=22
+Dec 03, 2026 8:53:14 PM AutoScale checkAndScale
+INFO: CPU=36.71%, QueueReady=0, HeapUsed=123.84 MB, HeapMax=478.00 MB, ReceivedTotal=274051, ConsumedTotal=274051, ConsumeRate=2349.90 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.28%, QueuedTasks=0, CompletedTasks=190409, LargestPoolSize=10
+Dec 03, 2026 8:53:19 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2375 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.310 maxConfirmMs=22
+Dec 03, 2026 8:53:19 PM AutoScale checkAndScale
+INFO: CPU=37.19%, QueueReady=0, HeapUsed=126.30 MB, HeapMax=478.00 MB, ReceivedTotal=286766, ConsumedTotal=286766, ConsumeRate=2527.33 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.16, WorkerUtilization=1.55%, QueuedTasks=0, CompletedTasks=199118, LargestPoolSize=10
+Dec 03, 2026 8:53:24 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2405 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.343 maxConfirmMs=22
+Dec 03, 2026 8:53:24 PM AutoScale checkAndScale
+INFO: CPU=32.79%, QueueReady=0, HeapUsed=133.44 MB, HeapMax=478.00 MB, ReceivedTotal=298991, ConsumedTotal=298991, ConsumeRate=2439.15 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.49%, QueuedTasks=0, CompletedTasks=207565, LargestPoolSize=10
+Dec 03, 2026 8:53:29 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2438 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.360 maxConfirmMs=22
+Dec 03, 2026 8:53:30 PM AutoScale checkAndScale
+INFO: CPU=33.91%, QueueReady=0, HeapUsed=139.49 MB, HeapMax=478.00 MB, ReceivedTotal=310534, ConsumedTotal=310533, ConsumeRate=2299.20 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=1, AvgActiveWorkers=0.16, WorkerUtilization=1.63%, QueuedTasks=0, CompletedTasks=215358, LargestPoolSize=10
+Dec 03, 2026 8:53:34 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2471 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.373 maxConfirmMs=22
+Dec 03, 2026 8:53:35 PM AutoScale checkAndScale
+INFO: CPU=36.80%, QueueReady=0, HeapUsed=139.67 MB, HeapMax=478.00 MB, ReceivedTotal=323876, ConsumedTotal=323876, ConsumeRate=2652.16 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.14, WorkerUtilization=1.42%, QueuedTasks=0, CompletedTasks=224609, LargestPoolSize=10
+Dec 03, 2026 8:53:39 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2491 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.382 maxConfirmMs=22
+Dec 03, 2026 8:53:40 PM AutoScale checkAndScale
+INFO: CPU=36.78%, QueueReady=0, HeapUsed=146.07 MB, HeapMax=478.00 MB, ReceivedTotal=336091, ConsumedTotal=336091, ConsumeRate=2437.64 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.12, WorkerUtilization=1.23%, QueuedTasks=0, CompletedTasks=232921, LargestPoolSize=10
+Dec 03, 2026 8:53:44 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2519 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.413 maxConfirmMs=22
+Dec 03, 2026 8:53:45 PM AutoScale checkAndScale
+INFO: CPU=33.63%, QueueReady=0, HeapUsed=152.83 MB, HeapMax=478.00 MB, ReceivedTotal=347730, ConsumedTotal=347730, ConsumeRate=2320.37 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.33%, QueuedTasks=0, CompletedTasks=240766, LargestPoolSize=10
+Dec 03, 2026 8:53:49 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2553 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.428 maxConfirmMs=22
+Dec 03, 2026 8:53:50 PM AutoScale checkAndScale
+INFO: CPU=35.98%, QueueReady=0, HeapUsed=158.15 MB, HeapMax=478.00 MB, ReceivedTotal=360858, ConsumedTotal=360858, ConsumeRate=2606.31 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.14, WorkerUtilization=1.44%, QueuedTasks=0, CompletedTasks=249712, LargestPoolSize=10
+Dec 03, 2026 8:53:54 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2583 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.457 maxConfirmMs=22
+Dec 03, 2026 8:53:55 PM AutoScale checkAndScale
+INFO: CPU=31.22%, QueueReady=0, HeapUsed=158.96 MB, HeapMax=478.00 MB, ReceivedTotal=373080, ConsumedTotal=373080, ConsumeRate=2435.63 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.50%, QueuedTasks=0, CompletedTasks=258094, LargestPoolSize=10
+Dec 03, 2026 8:53:59 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2611 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.459 maxConfirmMs=22
+Dec 03, 2026 8:54:00 PM AutoScale checkAndScale
+INFO: CPU=34.37%, QueueReady=0, HeapUsed=168.59 MB, HeapMax=478.00 MB, ReceivedTotal=384827, ConsumedTotal=384827, ConsumeRate=2340.51 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.11, WorkerUtilization=1.14%, QueuedTasks=0, CompletedTasks=266029, LargestPoolSize=10
+Dec 03, 2026 8:54:04 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2635 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.465 maxConfirmMs=22
+Dec 03, 2026 8:54:05 PM AutoScale checkAndScale
+INFO: CPU=37.69%, QueueReady=0, HeapUsed=172.66 MB, HeapMax=478.00 MB, ReceivedTotal=397604, ConsumedTotal=397604, ConsumeRate=2541.67 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.26, WorkerUtilization=2.57%, QueuedTasks=0, CompletedTasks=274572, LargestPoolSize=10
+Dec 03, 2026 8:54:09 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2669 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.486 maxConfirmMs=22
+Dec 03, 2026 8:54:10 PM AutoScale checkAndScale
+INFO: CPU=36.42%, QueueReady=0, HeapUsed=179.36 MB, HeapMax=478.00 MB, ReceivedTotal=409738, ConsumedTotal=409738, ConsumeRate=2420.51 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.47%, QueuedTasks=0, CompletedTasks=282772, LargestPoolSize=10
+Dec 03, 2026 8:54:14 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2694 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.501 maxConfirmMs=22
+Dec 03, 2026 8:54:15 PM AutoScale checkAndScale
+INFO: CPU=38.65%, QueueReady=0, HeapUsed=181.22 MB, HeapMax=478.00 MB, ReceivedTotal=421391, ConsumedTotal=421390, ConsumeRate=2324.36 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.35%, QueuedTasks=0, CompletedTasks=290541, LargestPoolSize=10
+Dec 03, 2026 8:54:19 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2716 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.500 maxConfirmMs=22
+Dec 03, 2026 8:54:20 PM AutoScale checkAndScale
+INFO: CPU=34.70%, QueueReady=0, HeapUsed=189.93 MB, HeapMax=478.00 MB, ReceivedTotal=434492, ConsumedTotal=434492, ConsumeRate=2605.29 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.32%, QueuedTasks=0, CompletedTasks=299470, LargestPoolSize=10
+Dec 03, 2026 8:54:24 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2731 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.508 maxConfirmMs=22
+Dec 03, 2026 8:54:25 PM AutoScale checkAndScale
+INFO: CPU=38.18%, QueueReady=0, HeapUsed=194.97 MB, HeapMax=478.00 MB, ReceivedTotal=446492, ConsumedTotal=446492, ConsumeRate=2391.87 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.12, WorkerUtilization=1.21%, QueuedTasks=0, CompletedTasks=307548, LargestPoolSize=10
+Dec 03, 2026 8:54:29 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2757 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.518 maxConfirmMs=22
+Dec 03, 2026 8:54:30 PM AutoScale checkAndScale
+INFO: CPU=36.29%, QueueReady=0, HeapUsed=197.64 MB, HeapMax=478.00 MB, ReceivedTotal=458293, ConsumedTotal=458293, ConsumeRate=2352.67 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.45%, QueuedTasks=4, CompletedTasks=315422, LargestPoolSize=10
+Dec 03, 2026 8:54:34 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2785 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.520 maxConfirmMs=22
+Dec 03, 2026 8:54:35 PM AutoScale checkAndScale
+INFO: CPU=36.63%, QueueReady=0, HeapUsed=201.18 MB, HeapMax=478.00 MB, ReceivedTotal=471822, ConsumedTotal=471822, ConsumeRate=2688.59 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.15, WorkerUtilization=1.48%, QueuedTasks=0, CompletedTasks=324708, LargestPoolSize=10
+Dec 03, 2026 8:54:39 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2807 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.546 maxConfirmMs=22
+Dec 03, 2026 8:54:40 PM AutoScale checkAndScale
+INFO: CPU=36.62%, QueueReady=0, HeapUsed=204.73 MB, HeapMax=478.00 MB, ReceivedTotal=483769, ConsumedTotal=483769, ConsumeRate=2381.78 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.34%, QueuedTasks=1, CompletedTasks=332668, LargestPoolSize=10
+Dec 03, 2026 8:54:44 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2819 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.547 maxConfirmMs=22
+Dec 03, 2026 8:54:45 PM AutoScale checkAndScale
+INFO: CPU=27.42%, QueueReady=0, HeapUsed=211.70 MB, HeapMax=478.00 MB, ReceivedTotal=492740, ConsumedTotal=492740, ConsumeRate=1786.70 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.09, WorkerUtilization=0.89%, QueuedTasks=0, CompletedTasks=338849, LargestPoolSize=10
+Dec 03, 2026 8:54:49 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2831 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.548 maxConfirmMs=22
+Dec 03, 2026 8:54:50 PM AutoScale checkAndScale
+INFO: CPU=34.13%, QueueReady=0, HeapUsed=218.53 MB, HeapMax=478.00 MB, ReceivedTotal=499951, ConsumedTotal=499951, ConsumeRate=1440.76 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.13, WorkerUtilization=1.32%, QueuedTasks=0, CompletedTasks=343780, LargestPoolSize=10
+Dec 03, 2026 8:54:54 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2831 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.548 maxConfirmMs=22
+Dec 03, 2026 8:54:55 PM AutoScale checkAndScale
+INFO: CPU=0.60%, QueueReady=0, HeapUsed=219.08 MB, HeapMax=478.00 MB, ReceivedTotal=500000, ConsumedTotal=500000, ConsumeRate=9.79 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.00, WorkerUtilization=0.01%, QueuedTasks=0, CompletedTasks=343828, LargestPoolSize=10
+Dec 03, 2026 8:54:59 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2831 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.548 maxConfirmMs=22
+Dec 03, 2026 8:55:00 PM AutoScale checkAndScale
+INFO: CPU=0.30%, QueueReady=0, HeapUsed=219.18 MB, HeapMax=478.00 MB, ReceivedTotal=500000, ConsumedTotal=500000, ConsumeRate=0.00 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.00, WorkerUtilization=0.00%, QueuedTasks=0, CompletedTasks=343828, LargestPoolSize=10
+Dec 03, 2026 8:55:04 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2831 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.548 maxConfirmMs=22
+Dec 03, 2026 8:55:05 PM AutoScale checkAndScale
+INFO: CPU=0.50%, QueueReady=0, HeapUsed=219.30 MB, HeapMax=478.00 MB, ReceivedTotal=500000, ConsumedTotal=500000, ConsumeRate=0.00 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.00, WorkerUtilization=0.00%, QueuedTasks=0, CompletedTasks=343828, LargestPoolSize=10
+Dec 03, 2026 8:55:05 PM ConsumerPool printTimingStats
+INFO: TIMING_SUMMARY_STARTED
+Dec 03, 2026 8:55:05 PM ConsumerPool printTimingStats
+INFO: CONSUMER_LAG_SUMMARY samples=500000 mean=52.761 ms, max=1425 ms, >=100ms=102843 (20.57%), invalid=0
+Dec 03, 2026 8:55:06 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_JSON_DESERIALIZATION samples=500000 mean=0.0127 ms p95=0.0119 ms p99=0.0210 ms
+Dec 03, 2026 8:55:06 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_SKIER_VERTICAL samples=500000 mean=0.0021 ms p95=0.0016 ms p99=0.0031 ms
+Dec 03, 2026 8:55:07 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_TOPN samples=500000 mean=0.0008 ms p95=0.0011 ms p99=0.0026 ms
+Dec 03, 2026 8:55:07 PM ConsumerPool printTimingStats
+INFO: CONSUMER_TIMING_RESORT_LOCK_WAIT samples=500000 mean=0.0001 ms p95=0.0001 ms p99=0.0002 ms
+Dec 03, 2026 8:55:07 PM ConsumerPool printTimingStats
+INFO: CONSUMER_INCOMPLETE_STATS received=500000 consumed=500000 processed=500000 aggregationFailures=0
+Dec 03, 2026 8:55:07 PM ConsumerPool printTimingStats
+INFO: TIMING_SUMMARY_COMPLETED
+Dec 03, 2026 8:55:09 PM AsyncLeaderboardChannelPool logMetrics
+INFO: PUBLISHER_METRICS inFlight=0 peak=10 peakPerChannel=3 capacity=160 acked=2831 failed=0 timeouts=0 backpressure=0 avgConfirmMs=4.548 maxConfirmMs=22
+Dec 03, 2026 8:55:10 PM AutoScale checkAndScale
+INFO: CPU=51.15%, QueueReady=0, HeapUsed=242.73 MB, HeapMax=478.00 MB, ReceivedTotal=500000, ConsumedTotal=500000, ConsumeRate=0.00 msg/s, CoreThreads=10, PoolSize=10, ActiveThreads=0, AvgActiveWorkers=0.00, WorkerUtilization=0.00%, QueuedTasks=0, CompletedTasks=343828, LargestPoolSize=10

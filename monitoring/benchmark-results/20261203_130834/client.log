@@ -1,0 +1,128 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for cs6650.lab2:ski-consumer:jar:1.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.(groupId:artifactId)' must be unique but found duplicate declaration of plugin org.apache.maven.plugins:maven-war-plugin @ line 80, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:ski-consumer >----------------------
+[INFO] Building ski-consumer 1.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ ski-consumer ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:compile (default-compile) @ ski-consumer ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- exec-maven-plugin:3.1.0:java (default-cli) @ ski-consumer ---
+
+Swipe Generation time: 38ms
+Generated events count is 32000
+Producer-Consumer overlap observed: true
+Concurrent ingest phase throughput: 1218.44 req/s
+HTTP Ingest Latency: Sample size: 32000, Mean: 26.0403 ms, Median: 18.0000 ms, p95: 98 ms, p99: 113 ms, Min: 11 ms, Max: 255 ms
+
+
+Throughput per Resort:
+Resort 1: 3111 swipes, 118.46 req/s 
+Resort 2: 3232 swipes, 123.06 req/s 
+Resort 3: 3242 swipes, 123.44 req/s 
+Resort 4: 3357 swipes, 127.82 req/s 
+Resort 5: 3165 swipes, 120.51 req/s 
+Resort 6: 3257 swipes, 124.01 req/s 
+Resort 7: 3165 swipes, 120.51 req/s 
+Resort 8: 3147 swipes, 119.83 req/s 
+Resort 9: 3171 swipes, 120.74 req/s 
+Resort 10: 3153 swipes, 120.05 req/s 
+
+
+32000 post across 32 threads in 26263 ms (1218 msg/s)
+
+HTTP attempts recorded 32000 posts.
+For 32 threads, successfully sent out 32000 SWIPE posts, number of failed SWIPE posts is 0. Waited for 849
+
+HTTP Reliability Summary:
+Total logical requests: 32000. Actual HTTP attempts: 32000. Connection resets: 0. Timeout errors: 0. Other IO errors: 0. Retried logical requests: 0
+Final successful requests: 32000, Final failed requests: 0
+
+
+Swipe Generation time: 101ms
+Generated events count is 468000
+Producer-Consumer overlap observed: true
+Concurrent ingest phase throughput: 3690.59 req/s
+HTTP Ingest Latency: Sample size: 468000, Mean: 69.0387 ms, Median: 56.0000 ms, p95: 135 ms, p99: 152 ms, Min: 11 ms, Max: 710 ms
+
+
+Throughput per Resort:
+Resort 1: 46557 swipes, 367.14 req/s 
+Resort 2: 46445 swipes, 366.26 req/s 
+Resort 3: 46822 swipes, 369.23 req/s 
+Resort 4: 46596 swipes, 367.45 req/s 
+Resort 5: 47206 swipes, 372.26 req/s 
+Resort 6: 46356 swipes, 365.56 req/s 
+Resort 7: 46726 swipes, 368.48 req/s 
+Resort 8: 47070 swipes, 371.19 req/s 
+Resort 9: 47221 swipes, 372.38 req/s 
+Resort 10: 47001 swipes, 370.64 req/s 
+
+
+468000 post across 256 threads in 126809 ms (3690 msg/s)
+
+HTTP attempts recorded 468000 posts.
+For 256 threads, successfully sent out 468000 SWIPE posts, number of failed SWIPE posts is 0. Waited for 0
+
+HTTP Reliability Summary:
+Total logical requests: 468000. Actual HTTP attempts: 468000. Connection resets: 0. Timeout errors: 0. Other IO errors: 0. Retried logical requests: 0
+Final successful requests: 468000, Final failed requests: 0
+
+Resort 1 got 12 leaderboard updates, connected: 1, reconnected: 0, time for connection is 318 ms
+WebSocket Push Latency: Sample size: 12, Mean: 383.1667 ms, Median: 447.0000 ms, p95: 517 ms, p99: 517 ms, Min: 84 ms, Max: 517 ms
+
+Resort 2 got 15 leaderboard updates, connected: 1, reconnected: 0, time for connection is 105 ms
+WebSocket Push Latency: Sample size: 15, Mean: 363.6000 ms, Median: 373.0000 ms, p95: 516 ms, p99: 516 ms, Min: 75 ms, Max: 516 ms
+
+Resort 3 got 1 leaderboard updates, connected: 1, reconnected: 0, time for connection is 29 ms
+WebSocket Push Latency: Sample size: 1, Mean: 64.0000 ms, Median: 64.0000 ms, p95: 64 ms, p99: 64 ms, Min: 64 ms, Max: 64 ms
+
+Resort 4 got 77 leaderboard updates, connected: 1, reconnected: 0, time for connection is 29 ms
+WebSocket Push Latency: Sample size: 77, Mean: 485.7273 ms, Median: 493.0000 ms, p95: 780 ms, p99: 829 ms, Min: 8 ms, Max: 829 ms
+
+Resort 5 got 47 leaderboard updates, connected: 1, reconnected: 0, time for connection is 28 ms
+WebSocket Push Latency: Sample size: 47, Mean: 640.1277 ms, Median: 717.0000 ms, p95: 802 ms, p99: 810 ms, Min: 63 ms, Max: 810 ms
+
+Resort 6 got 52 leaderboard updates, connected: 1, reconnected: 0, time for connection is 30 ms
+WebSocket Push Latency: Sample size: 52, Mean: 585.3654 ms, Median: 656.5000 ms, p95: 807 ms, p99: 813 ms, Min: 138 ms, Max: 813 ms
+
+Resort 7 got 13 leaderboard updates, connected: 1, reconnected: 0, time for connection is 27 ms
+WebSocket Push Latency: Sample size: 13, Mean: 351.3846 ms, Median: 364.0000 ms, p95: 526 ms, p99: 526 ms, Min: 64 ms, Max: 526 ms
+
+Resort 8 got 72 leaderboard updates, connected: 1, reconnected: 0, time for connection is 31 ms
+WebSocket Push Latency: Sample size: 72, Mean: 437.5556 ms, Median: 467.5000 ms, p95: 801 ms, p99: 821 ms, Min: 8 ms, Max: 821 ms
+
+Resort 9 got 11 leaderboard updates, connected: 1, reconnected: 0, time for connection is 32 ms
+WebSocket Push Latency: Sample size: 11, Mean: 398.2727 ms, Median: 435.0000 ms, p95: 528 ms, p99: 528 ms, Min: 79 ms, Max: 528 ms
+
+Resort 10 got 306 leaderboard updates, connected: 1, reconnected: 0, time for connection is 30 ms
+WebSocket Push Latency: Sample size: 306, Mean: 125.3007 ms, Median: 25.0000 ms, p95: 721 ms, p99: 809 ms, Min: 7 ms, Max: 826 ms
+
+Overall WebSocket Push Latency:
+WebSocket Push Latency: Sample size: 606, Mean: 308.3119 ms, Median: 228.0000 ms, p95: 775 ms, p99: 810 ms, Min: 7 ms, Max: 829 ms
+
+For the HTTP ingest Swipe POST:
+The WarmUp runtime is 26517 ms.
+Total wall-clock runtime is 154554 ms.
+For WebSocket subscribe:
+Leaderboard received 606 updates in total, the total number of connected is 10, total number of reconnected is 0.
+And total time for connection establish is 659 ms.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:36 min
+[INFO] Finished at: 2026-12-03T13:11:33-08:00
+[INFO] ------------------------------------------------------------------------
